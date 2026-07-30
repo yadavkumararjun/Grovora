@@ -78,7 +78,7 @@ function ShopCard({ shop }) {
 
         {/* Button */}
         <Link
-         to={`/shop/${shop.name}`}
+         to={`/shop/${shop.id}`}
           className="
             mt-6
             flex

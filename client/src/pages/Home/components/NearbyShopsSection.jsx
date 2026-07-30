@@ -1,5 +1,5 @@
 import { ArrowRight, MapPin } from "lucide-react";
-import SHOPS from "../../../data/home/shops";
+import SHOPS from "../../../data/shop/shops";
 import ShopCard from "../../Home/components/ShopCard";
 
 function NearbyShopsSection() {

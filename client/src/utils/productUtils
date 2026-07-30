@@ -1,0 +1,31 @@
+import { PRODUCTS } from "../data/shop/product";
+
+/**
+ * Returns all products of a shop
+ */
+export const getProductsByShop = (shopId) => {
+  return PRODUCTS.filter(
+    (product) => product.shopId === Number(shopId)
+  );
+};
+
+/**
+ * Returns featured products of a shop
+ */
+export const getFeaturedProducts = (shopId) => {
+  return PRODUCTS.filter(
+    (product) =>
+      product.shopId === Number(shopId) && product.featured
+  );
+};
+
+/**
+ * Returns products by category
+ */
+export const getProductsByCategory = (shopId, category) => {
+  return PRODUCTS.filter(
+    (product) =>
+      product.shopId === Number(shopId) &&
+      product.category === category
+  );
+};

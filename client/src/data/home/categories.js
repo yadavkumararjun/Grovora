@@ -1,10 +1,10 @@
 import vegetables from "../../assets/images/categories/vegetables.png"
-import fruits from "../../assets/images/categories/fruits.jpg";
+import fruits from "../../assets/images/categories/fruits.png";
 import dairy from "../../assets/images/categories/dairy.png";
 import grains from "../../assets/images/categories/grains.png";
 import bakery from "../../assets/images/categories/bakery.png";
-import beverages from "../../assets/images/categories/beverages.jpg";
-import dryFruits from "../../assets/images/categories/dry_fruits.jpg";
+import beverages from "../../assets/images/categories/beverages.png";
+import dryFruits from "../../assets/images/categories/dry_fruits.png";
 
 const CATEGORIES = [
   {
