@@ -19,25 +19,14 @@ function CheckoutFooter() {
   const total = itemTotal;
 
   const handlePlaceOrder = () => {
-    if (loading || cartItems.length === 0) return;
+  if (loading || cartItems.length === 0) return;
 
-    setLoading(true);
+  setLoading(true);
 
-    // ============================================
-    // Backend Flow (Later)
-    // 1. Create Order
-    // 2. Payment (Razorpay)
-    // 3. Verify Payment
-    // 4. Clear Cart
-    // 5. Redirect to Success Page
-    // ============================================
-
-    clearCart();
-
-    navigate("/order-success", {
-      replace: true,
-    });
-  };
+  navigate("/order-success", {
+    replace: true,
+  });
+};
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 border-t bg-white shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
