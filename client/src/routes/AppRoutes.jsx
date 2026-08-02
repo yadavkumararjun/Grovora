@@ -12,7 +12,8 @@ import VerifyOtp from "../pages/Auth/VerifyOtp";
 
 import ProtectedRoute from "./ProtectedRoute";
 import PublicRoute from "./PublicRoute";
-
+import Checkout from "../pages/Checkout/Checkout";
+import OrderSuccess from "../pages/OrderSuccess/OrderSuccess";
 function AppRoutes() {
   return (
     <Routes>
@@ -28,10 +29,13 @@ function AppRoutes() {
         <Route path="/" element={<Home />} />
         <Route path="/shop/:id" element={<ShopDetails />} />
         <Route path="/cart" element={<Cart />} />
+        
 
         {/* Protected Pages */}
         <Route element={<ProtectedRoute />}>
           <Route path="/address" element={<Address />} />
+          <Route path="/checkout" element={<Checkout />} />
+          <Route path="/order-success" element={<OrderSuccess />} />
         </Route>
       </Route>
     </Routes>
